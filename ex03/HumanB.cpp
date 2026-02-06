@@ -12,7 +12,7 @@
 
 #include "HumanB.hpp"
 
-HumanB::HumanB(const std::string& name):_name(name), _weapon()
+HumanB::HumanB(const std::string& name):_name(name), _weapon(NULL)
 {
     
 }
@@ -21,10 +21,12 @@ HumanB::~HumanB(void)
 }
 void HumanB::attack() const
 {
-    if(_weapon)
-        _weapon->getType();
-    else
-        std::cout << this->_name << " attacks with their " << _weapon->getType() <<std::endl;
+   if (_weapon)
+		std::cout << _name << " attacks with their "
+				  << _weapon->getType() << std::endl;
+	else
+		std::cout << _name << " attacks with their bare hands"
+				  << std::endl;
     
 }
 

@@ -23,8 +23,8 @@ class Weapon
       
     public:
         Weapon(const std::string& type);
-        ~Weapon();
-        const std::string& getType()const;
+        ~Weapon(void);
+        const std::string& getType(void)const;
         void setType(const std::string& newType);
 };
 #endif
