@@ -6,11 +6,11 @@
 #    By: hsamira <hsamira@student.42.fr>            +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/02/03 11:17:32 by hsamira           #+#    #+#              #
-#    Updated: 2026/02/03 11:29:35 by hsamira          ###   ########.fr        #
+#    Updated: 2026/02/08 16:33:42 by hsamira          ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
-NAME = UnnecessaryViolence
+NAME = weapon
 CXX = c++
 CXXFLAG = -Wall -Werror -Wextra -std=c++98
 

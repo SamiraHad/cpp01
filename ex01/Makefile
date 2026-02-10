@@ -6,11 +6,11 @@
 #    By: hsamira <hsamira@student.42.fr>            +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/01/30 16:42:41 by hsamira           #+#    #+#              #
-#    Updated: 2026/02/02 11:44:50 by hsamira          ###   ########.fr        #
+#    Updated: 2026/02/08 16:34:27 by hsamira          ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
-NAME = Moarbrainz
+NAME = zombies
 CXX = c++
 CXXFLAG = -Wall -Werror -Wextra -std=c++98
 

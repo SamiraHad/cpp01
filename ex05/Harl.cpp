@@ -6,7 +6,7 @@
 /*   By: hsamira <hsamira@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/07 12:04:36 by hsamira           #+#    #+#             */
-/*   Updated: 2026/02/07 17:24:19 by hsamira          ###   ########.fr       */
+/*   Updated: 2026/02/08 11:32:46 by hsamira          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -42,6 +42,19 @@ void Harl::error(void)
 
 void Harl::complain( std::string level)
 {
-    std::string cases[4] = {"DEBUG", "INFO", "WARNING", "ERROR"};
-    std::string Harl::*fonctions[4] = "debug" 
+    std::string levels[4] = {"DEBUG", "INFO", "WARNING", "ERROR"};
+    void (Harl::*fonctions[4])(void) = 
+    {
+        &Harl::debug, &Harl::info, &Harl::warning, &Harl::error
+    };
+    
+    for(int i = 0; i < 4; i++)
+    {
+        if(levels[i] == level)
+        {
+            (this->*fonctions[i])();
+            return;
+        }
+    }
+    std::cerr << "Invalid level" << std::endl;
 }

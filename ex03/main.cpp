@@ -6,7 +6,7 @@
 /*   By: hsamira <hsamira@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/03 11:17:28 by hsamira           #+#    #+#             */
-/*   Updated: 2026/02/03 15:18:32 by hsamira          ###   ########.fr       */
+/*   Updated: 2026/02/08 16:18:54 by hsamira          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,7 @@ int main()
     
     HumanA bob("Bob", club);
     bob.attack();
-    club.setType("some  other type of club");
+    club.setType("some other type of club");
     bob.attack();
     }
     

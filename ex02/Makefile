@@ -6,11 +6,11 @@
 #    By: hsamira <hsamira@student.42.fr>            +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/02/02 14:23:17 by hsamira           #+#    #+#              #
-#    Updated: 2026/02/03 11:07:00 by hsamira          ###   ########.fr        #
+#    Updated: 2026/02/08 14:42:43 by hsamira          ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
-NAME = HiThisIsBrain
+NAME = a.out
 CXX = c++
 CXXFLAG = -Wall -Werror -Wextra -std=c++98
 

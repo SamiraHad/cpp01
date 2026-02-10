@@ -6,11 +6,11 @@
 #    By: hsamira <hsamira@student.42.fr>            +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/01/30 11:51:08 by hsamira           #+#    #+#              #
-#    Updated: 2026/02/03 11:28:13 by hsamira          ###   ########.fr        #
+#    Updated: 2026/02/08 14:42:16 by hsamira          ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
-NAME =  BraiiiiiiinnnzzzZ
+NAME = zombie
 CXX = c++
 CXXFLAG = -Wall -Wextra -Werror -std=c++98
 

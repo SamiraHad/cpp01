@@ -6,7 +6,7 @@
 /*   By: hsamira <hsamira@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/03 10:25:41 by hsamira           #+#    #+#             */
-/*   Updated: 2026/02/03 11:10:15 by hsamira          ###   ########.fr       */
+/*   Updated: 2026/02/08 16:31:19 by hsamira          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,7 +25,7 @@ int main()
 
       std::cout << "The value of the string variable : " << str << std::endl;
       std::cout << "The value pointed to by stringPTR : " << *stringPTR << std::endl;
-      std::cout << "The value pointed to by stringREF : " << stringREF << std::endl;
+      std::cout << "The value pointed tostd:: by stringREF : " << stringREF << std::endl;
       
       return(0);
 }
